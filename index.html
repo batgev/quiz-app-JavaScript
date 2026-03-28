@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!--Start screen section-->
+    <div class="start-screen active" id="start-screen">
+        <h2 class="start-screen-header" id="start-screen-header">Quiz Screen</h2>
+        <span>Click on start to begin the quiz</span>
+        <button class="start-screen-btn" id="start-btn">Start Quiz</button>
+    </div>
+
+    <!--quiz screen sectin-->
+    <div class="quiz-screen" id="quiz-screen">
+        <div class="question-box" id="question-box">Loading...</div>
+        <div class="quiz-info">
+            <span>Question <span id="question-number">0</span> out of <span id="total-questions">0</span></span>
+            <span class="score">Score <span class="score" id="score">0</span></span>
+        </div>
+        <div id="answer-box" class="answer-box"></div>
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar"></div>
+        </div>
+    </div>
+
+    <!--results screen section-->
+    <div class="results-screen" id="results-screen">
+        <h2 class="start-screen-header">End Of Quiz!</h2>
+        <span>Your total score is <span id="final-score"></span></span>
+        <button class="start-screen-btn" id="results-btn">Try Again</button>
+    </div>
+
+    <script src="script.js" defer></script>
+</body> 
+</html>

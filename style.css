@@ -1,0 +1,181 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+  background: #f5efe6;
+}
+.start-screen {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  background-color: white;
+  min-width: 320px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.3);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.start-screen.active {
+  display: flex;
+}
+
+.start-screen-header {
+  color: #e86a33;
+  font-weight: bold;
+}
+.start-screen-btn {
+  background-color: #e86a33;
+  color: white;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  padding: 5px;
+}
+
+.quiz-screen {
+  display: none;
+}
+.quiz-screen.active {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 35px;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  background-color: white;
+  width: 400px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.3);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.quiz-info {
+  display: flex;
+  width: 95%;
+  justify-content: space-between;
+}
+.progress-container {
+  width: 100%;
+  height: 8px;
+  background-color: #fac3ac;
+}
+.progress-bar {
+  height: 100%;
+  width: 0%;
+  max-width: 100%;
+  background-color: #e86a33;
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+  transition: width 0.3s ease-out;
+}
+.score {
+  font-weight: bold;
+}
+.question-box {
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: #e86a33;
+  text-align: center;
+}
+#answer-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  gap: 15px;
+}
+
+.answer-btn {
+  width: 90%;
+  height: 2rem;
+  border: none;
+  background-color: beige;
+  outline: none;
+  text-align: left;
+  padding-left: 10px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.answer-btn:hover {
+  background-color: rgb(241, 241, 135);
+}
+
+.correct-answer {
+  background-color: rgb(130, 238, 130);
+  color: white;
+}
+.wrong-answer {
+  background-color: rgb(235, 108, 108);
+  color: white;
+}
+
+.results-screen {
+  display: none;
+}
+
+.results-screen.active {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  align-items: center;
+  gap: 35px;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+
+  width: 400px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.3);
+  border-radius: 10px;
+  padding: 10px;
+}
+@media (max-width:600px){
+ 
+  .quiz-screen.active{
+    max-width: 97vw;
+  }
+  .results-screen.active{
+    max-width: 97vw;
+  }
+}
