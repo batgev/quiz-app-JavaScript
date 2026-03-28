@@ -85,13 +85,13 @@ resultScreenBtn.addEventListener('click',()=>{
         setTimeout(()=>{
             currentQuestionIndex++;
             startQuiz()
-        },1000)
+        },2000)
        }else{
         selectedBtn.classList.add("wrong-answer")
          setTimeout(()=>{
             currentQuestionIndex++;
             startQuiz()
-        },1000)
+        },2000)
        }
         
     }
